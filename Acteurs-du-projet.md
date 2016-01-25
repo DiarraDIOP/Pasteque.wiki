@@ -2,13 +2,13 @@ Les différents acteurs du projet sont :
 
 Responsable du projet :
 
-Didier COURTAUD
-Philippe PARY
+* Didier COURTAUD
+* Philippe PARY
 
 Développeurs:
 
-Amal BACHARA 
+* Amal BACHARA 
 
-Sokhna Diarra DIOP 
+* Sokhna Diarra DIOP 
 
-Ilham MESTARI 
+* Ilham MESTARI 
