@@ -4,9 +4,9 @@ Etape 1 : installer Wampserver et le lancer afin d'avoir accès à MYSQL et de p
 
 Etape 2 : aller sur le GITHUB du projet et le cloner dans le dossier WWW de wamp afin que celui-ci soit présent dans le localhost
 
-Etape 3: créer sur MYSQL la base de données en la nommant : "bddpasteque"
+Etape 3: créer sur MYSQL la base de données en la nommant : "pasteque"
 
-Etape 4 : Une fois le clone fini, récupérer le fichier bddpasteque.zip disponible dans www\Pasteque\Code\bdd et le lancer depuis MYSQL (base : "bddpasteque" et onglet : "SQL")
+Etape 4 : Une fois le clone fini, récupérer le fichier pasteque.zip disponible dans www\Pasteque\Code\bdd et le lancer depuis MYSQL (base : "pasteque" et onglet : "SQL")
 
 Etape 6 : Vous pouvez à présent lancer le projet à partir de l'adresse suivante : http://localhost/Pasteque/Code
 
