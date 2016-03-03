@@ -15,6 +15,8 @@ Concernant cette architecture, le projet est divisé en plusieurs dossiers afin 
 * |--- script/
 
 
+***
+
 
 * bdd : dans ce dossier se trouve la base de donnée qui nous permet de tester notre application
 * bower_components : dans ce dossier se trouve toutes les librairies utilisées dans le projet, tels que BootStrap.
