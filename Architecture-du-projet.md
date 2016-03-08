@@ -2,17 +2,18 @@ Pour la réalisation du projet, nous avons récupéré choisis d'adopter l'archi
 
 Concernant cette architecture, le projet est divisé en plusieurs dossiers afin de mieux se retrouver:
 
-* |--- bdd/ 
-* |--- bower_components/ 
-* |--- calculatrice/ 
-* |--- config/
-* |--- dist/
-* |--- img/
-* |--- js/
-* |--- less/
-* |--- pages/
-* |    |--- include/
-* |--- script/
+|--- bdd/ 
+|--- bower_components/ 
+|--- config/
+|--- dist/
+|    |---css/
+|    |---js/
+|--- img/
+|--- js/
+|--- less/
+|--- pages/
+|    |--- include/
+|--- script/
 
 
 ***
