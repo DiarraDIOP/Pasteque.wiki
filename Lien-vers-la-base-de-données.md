@@ -1,4 +1,4 @@
-Fichiers:
+## Fichiers:
 
 * Config.php : ce fichier permet de se connecter à la base de données voulu
 * script/ajoutProduit.php, et ajoutClient.php:Ces script permettent d'ajouter un client à la base et un produit au ticket 
