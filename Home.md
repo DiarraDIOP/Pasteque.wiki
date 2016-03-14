@@ -1,4 +1,4 @@
-Welcome to the Pasteque wiki!
+#PLAN
 
 * [Introduction](https://github.com/DiarraDIOP/Pasteque/wiki/Introduction)
 * [Acteurs du projet](https://github.com/DiarraDIOP/Pasteque/wiki/Acteurs-du-projet)
