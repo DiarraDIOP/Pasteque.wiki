@@ -44,3 +44,8 @@ Ajax combine JavaScript, les CSS, JSON, XML, le DOM et le XMLHttpRequest afin d'
 Outre le XML, les échanges de données entre client et serveur peuvent utiliser d'autres formats, tels que JSON.
 
 Les applications Ajax fonctionnent sur tous les navigateurs Web courants.
+
+**#8. PHP / PHP Object**
+PHP Object est un langage de programmation orienté objet, ce qui signifie que vous pouvez créer des objets, qui peuvent contenir des variables et des fonctions.
+Avec ce langage, nous pouvons regrouper nos fonctions et données en un seul endroit, nous pouvons créer des objets en utilisant facilement les classes (objets constructeurs), de sorte que nous pouvons créer beaucoup d'instances (objets, qui ont été construits par l'intermédiaire d'une classe), qui contiennent la plupart du temps les mêmes données, sauf quelques petites nuances.
+Ce langage sera utilisé afin de relier notre base de données, construire nos requêtes SQL qui seront appelées avec Ajax
